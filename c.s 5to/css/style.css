@@ -1,0 +1,130 @@
+
+
+body{
+
+    background-color: white; /* color fondo */
+    color: black; /* color letra general */
+}
+a{
+
+    color: white; /* color letra */
+    font-size: 18px;
+    }
+img{
+    width: 10%;
+    border-radius: 25px;
+    border: solid black 2px; 
+}
+
+
+    nav {
+  background: greenyellow;
+  text-align: center;
+  padding: 8px 0;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  padding: 6px 12px;
+}
+
+nav a.activo {
+  background: red; /* color sombteado de donde estas */
+}
+nav{
+    display: flex;
+    flex-wrap:wrap ;
+    align-items: center;
+    justify-content: center;
+    padding: 0,5 rem;
+    border-bottom: solid 1px aquamarine;
+    background-color:grey; /* color de fondo de atras de donde estas parado(liena negro)*/
+    text-decoration: none;
+    color: black;
+}
+
+table,tr,th{
+    border:solid 2px red;
+    border-collapse:collapse;
+    width: 50%;
+}
+
+tr:nth-child(even){
+
+
+    background-color:brown;
+    color: white;
+}
+tr:hover{
+
+    background-color:blue; /* color sombread en compuertas cunado  se seleciona lguna tabla */
+}
+
+nav a:hover {
+  background: #444; /* color de cuando selecionas algun interfaz*/
+  border-radius: 4px;
+}
+
+div{
+    width: 400px;
+    height: 400px;
+    background-color: gray;  /* color de todas las divisiones*/
+    margin: 5px;
+    }
+    .iguales{
+        background-color: brown;
+    }
+    #distinto{
+        background-color: green;
+    }
+.activo{
+
+    background-color:red; /* color sombteado de donde estas */
+}
+
+.login-box {
+  width: 320px;
+  margin: 80px auto;
+  padding: 2rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.login-box h2 {
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.login-box label {
+  display: block;
+  font-size: 13px;
+  margin-bottom: 4px;
+  color: #555;
+}
+
+.login-box input {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+.login-box button {
+  width: 100%;
+  padding: 10px;
+  background: #333;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.login-box p {
+  text-align: center;
+  font-size: 13px;
+  margin-top: 1rem;
+}

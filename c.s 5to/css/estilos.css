@@ -1,0 +1,170 @@
+body{
+
+    background-color: #45a049;
+    color: white;
+}
+a{
+
+    color: white;
+    font-size: 18px;
+}
+
+nav{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    padding: 0.5rem;
+    gap: 0.5rem;
+    border-bottom: solid 1px #aaa;
+    background-color: #eee;
+}
+nav a {
+    display: inline-block;
+    min-width: 9rem;
+    padding: 0.5rem;
+    border-radius: 0.2rem;
+    border: solid 1px #aaa;
+    text-align: center;
+    text-decoration: none;
+    color: #555;
+
+    background-color: #d4d4d4;
+}
+table, tr,th{
+    border: solid 2px red;
+    border-collapse: collapse;
+    width: 20%;
+}
+tr:nth-child(even){
+
+    background-color: #555;
+    color: white;
+}
+tr:hover{
+    background-color: coral;
+}
+/*clases y ids*/
+div{
+    width: 200px;
+    height: 200px;
+    background-color: rgb(88, 170, 96);
+    margin: 2px;
+}
+.iguales{
+    background-color: rgb(115, 0, 255);
+}
+#distinto{
+    background-color: green;
+}
+.activo{
+    background-color: red;
+}
+
+#forms{
+    border-radius: 5px;
+  background-color: #f2f2f2;
+  padding: 20px;
+}
+
+label {display: block;}
+
+input[type=text], select {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  display: inline-block;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+input[type=submit] {
+  width: 100%;
+  background-color: #4CAF50;
+  color: white;
+  padding: 14px;
+  margin: 8px 0;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+input[type=submit]:hover {
+  background-color: #45a049;
+
+
+}
+.General {
+    background-color: #45a049;
+    width: 80%;
+    margin: 0 auto;
+}
+.contenedor {
+    display: flex;
+    width: 100%;
+    height: 400px;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.texto {
+    margin: 0 auto;
+    background-color: red;
+    width: 90%;
+    display: flex;
+    flex-direction: row;
+}
+.dire{
+    width: 400px;
+}
+.dire img{
+    width: 108%;
+
+
+}
+.principal{
+    text-align: center;
+    font-size: 80px;
+
+}
+.subtitulo{
+    text-align: center;
+    font-size: 40px;
+}
+#especificacion {
+    display: grid;
+    grid-template-columns: repeat(3,minmax(200px,600px));
+    gap: 20px;
+    margin-inline: 20px;
+    
+}
+.box {
+    width: 100%;
+    height: auto;
+}
+
+.box h2, .box ul, .box p {
+    margin-inline: 20px;
+}
+
+#Pilares-seccion {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.Pilares {
+    width: 85%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    height: auto;
+    padding: 20px;
+    align-items: center;
+}
+
+img.centro {
+    width: 90%;
+    border-radius: 10px;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.1);
+}
